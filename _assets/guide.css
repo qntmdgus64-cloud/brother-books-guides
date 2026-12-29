@@ -1,4 +1,4 @@
-/* Brother Books — shared guide stylesheet
+/* Bori & Pine Books — shared guide stylesheet
    Used by the hub (index.html) and every book guide (/<slug>/index.html).
    From a book page link it as:  <link rel="stylesheet" href="../_assets/guide.css">
    System fonts only — no external requests, so pages load fast and use no extra bandwidth. */

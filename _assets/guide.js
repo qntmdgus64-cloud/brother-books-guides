@@ -1,4 +1,4 @@
-/* Brother Books — shared guide protections & lazy-load helper.
+/* Bori & Pine Books — shared guide protections & lazy-load helper.
    Include once at the end of every guide page:
      book page: <script src="../_assets/guide.js" defer></script>
      hub page:  <script src="_assets/guide.js" defer></script>
