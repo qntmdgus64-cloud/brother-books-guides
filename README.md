@@ -1,7 +1,7 @@
-# Brother Books — Color Reference Guides (공용 QR 가이드 허브)
+# Bori & Pine Books — Color Reference Guides (공용 QR 가이드 허브)
 
-Brother Books 컬러링북 구매자 전용 **컬러 정답지(QR 가이드)**를 한 곳에 묶어 무료 GitHub Pages로 서빙하는 공용 저장소입니다.
-성인 독립 단행본 시리즈(《Warm Rooms & Rainy Windows》, 《Butter & Crumbs》, 《Plump Succulents & Glass Gardens》 …)와 앞으로 나올 모든 단행본이 이 저장소 하나를 같이 씁니다.
+Bori & Pine Books 컬러링북 구매자 전용 **컬러 정답지(QR 가이드)**를 한 곳에 묶어 무료 GitHub Pages로 서빙하는 공용 저장소입니다.
+성인 독립 단행본 시리즈(《Warm Rooms & Rainy Windows》, 《Flour, Butter & Morning Light》, 《Plump Succulents & Glass Gardens》 …)와 앞으로 나올 모든 단행본이 이 저장소 하나를 같이 씁니다.
 
 - Hub: https://qntmdgus64-cloud.github.io/brother-books-guides/
 - Pages: `main` 브랜치 `/ (root)`, Deploy from a branch, HTTPS 강제
@@ -33,13 +33,13 @@ Brother Books 컬러링북 구매자 전용 **컬러 정답지(QR 가이드)**�
 ### 하위 폴더(slug) 규칙
 
 - URL은 `https://qntmdgus64-cloud.github.io/brother-books-guides/<slug>/` — QR 코드에는 **이 `<slug>/` 주소**를 넣습니다.
-- slug는 소문자 영문·숫자·하이픈만, 짧고 책 제목이 드러나게 (예: `warm-rooms`, `butter-crumbs`, `succulents`). 한 번 QR에 박히면 바꾸지 않습니다.
+- slug는 소문자 영문·숫자·하이픈만, 짧고 책 제목이 드러나게 (예: `warm-rooms`, `morning-bakery`, `succulents`). 한 번 QR에 박히면 바꾸지 않습니다.
 - 허브(`index.html`)에는 책 목록을 노출하지 않습니다. 구매 전 다른 책 도안 미리보기를 막기 위해서입니다(구매자는 책 안 QR로만 자기 책 페이지에 들어옴).
 
 | 예정 slug | 책 | 비고 |
 | --- | --- | --- |
 | `warm-rooms` | Warm Rooms & Rainy Windows (성인 ①) | 40장면 |
-| `butter-crumbs` | Butter & Crumbs Coloring Book (성인 ②) | 44장면 |
+| `morning-bakery` | Flour, Butter & Morning Light (성인 ②) | 44장면 |
 | `succulents` | Plump Succulents & Glass Gardens (성인 ③) | 44장면 |
 
 ---
